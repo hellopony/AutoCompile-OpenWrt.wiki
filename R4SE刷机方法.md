@@ -39,7 +39,7 @@ win32diskimager.rar | Windows utility. Under Linux users can use "dd"
 * 烧写完成后，切断电源，然后从NanoPi-R4SE端弹出SD卡，重新上电开机，NanoPi-R4SE会从eMMC启动你刚刚烧写的系统;
 
 
-### 烧写Flash镜像文件到eMMC
+### 烧写第三方Flash镜像文件到eMMC
 
     自动烧写(默认行为)
 
