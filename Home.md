@@ -5,4 +5,4 @@ Welcome to the AutoCompile-OpenWrt wiki!
 
 ***
 
-[GitHub Actions Instruction:](https://docs.github.com/cn/free-pro-team@latest/actions)
+[GitHub Actions Introduction](https://docs.github.com/cn/free-pro-team@latest/actions)
